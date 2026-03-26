@@ -1,0 +1,21 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Home - Khana Khazana{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-content">
+        <h1>Enjoy Delicious</h1>
+        <h2>Traditional Food</h2>
+        <p class="tagline">Good food warms the heart and mends the soul</p>
+        <a href="{% url 'menu' %}" class="cta-button">Order Now →</a>
+    </div>
+    <div class="hero-image">
+        <img src="{% static 'core/images/Pakistani_cuision.png' %}" 
+        alt="Traditional Pakistani Cuisine" 
+        style="width: 100%; height: 100%; max-width: 1920px;"
+        loading="lazy">
+    </div>
+</section>
+{% endblock %}
